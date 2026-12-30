@@ -1,0 +1,79 @@
+SourceID,SourceClass,SourceName,Relationship,TargetID,TargetClass,TargetName,basis,note
+TH01,Thinker,마이클 영,WROTE,WK01,Work,The Rise of the Meritocracy,direct,1958년 저작
+TH02,Thinker,존 롤스,WROTE,WK02,Work,A Theory of Justice,direct,1971년 저작
+TH03,Thinker,로버트 노직,WROTE,WK03,Work,"Anarchy, State, and Utopia",direct,1974년 저작
+TH04,Thinker,프리드리히 하이에크,WROTE,WK04,Work,The Constitution of Liberty,direct,1960년 저작
+TH05,Thinker,엘리자베스 앤더슨,WROTE,WK05,Work,What Is the Point of Equality?,direct,1999년 저작
+TH06,Thinker,조지 셰어,WROTE,WK06,Work,Desert,direct,1987년 저작
+TH07,Thinker,데이비드 밀러,WROTE,WK07,Work,Principles of Social Justice,direct,1999년 저작
+TH08,Thinker,토머스 멀리건,WROTE,WK08,Work,Justice and the Meritocratic State,direct,2018년 저작
+TH09,Thinker,마이클 샌델,WROTE,WK09,Work,The Tyranny of Merit,direct,2020년 저작
+TH10,Thinker,대니얼 마코비츠,WROTE,WK10,Work,The Meritocracy Trap,direct,2019년 저작
+WK08,Work,Justice and the Meritocratic State,STATES,CL01,Claim,능력에 따른 분배는 정의롭다,direct,원저작의 논지를 연구자가 요약
+WK08,Work,Justice and the Meritocratic State,STATES,CL02,Claim,사람은 자기 능력에 걸맞은 것을 받을 자격이 있다,direct,원저작의 논지를 연구자가 요약
+WK08,Work,Justice and the Meritocratic State,STATES,CL03,Claim,기회의 평등이 있으면 경쟁 결과는 정당하다,direct,원저작의 논지를 연구자가 요약
+WK06,Work,Desert,STATES,CL04,Claim,능력에 따른 채용은 지원자를 행위자로 존중한다,direct,원저작의 논지를 연구자가 요약
+WK07,Work,Principles of Social Justice,STATES,CL05,Claim,기여에 비례한 보상은 정당하다,direct,원저작의 논지를 연구자가 요약
+WK02,Work,A Theory of Justice,STATES,CL06,Claim,타고난 재능과 가정환경은 도덕적으로 임의적이다,direct,원저작의 논지를 연구자가 요약
+WK02,Work,A Theory of Justice,STATES,CL07,Claim,불평등은 최소 수혜자에게 이익일 때 허용된다,direct,원저작의 논지를 연구자가 요약
+WK03,Work,"Anarchy, State, and Utopia",STATES,CL08,Claim,자격이 없어도 정당하게 가진 것에는 권리가 있다,direct,원저작의 논지를 연구자가 요약
+WK03,Work,"Anarchy, State, and Utopia",STATES,CL09,Claim,정형화된 분배 원칙은 자유로운 교환을 계속 간섭한다,direct,원저작의 논지를 연구자가 요약
+WK04,Work,The Constitution of Liberty,STATES,CL10,Claim,시장 보상은 도덕적 공과를 반영하지 않으며 그렇게 만들려 해서도 안 된다,direct,원저작의 논지를 연구자가 요약
+WK05,Work,What Is the Point of Equality?,STATES,CL11,Claim,능력에 따른 위계는 시민의 동등한 관계를 해칠 수 있다,interpreted,원저작의 논지를 연구자가 요약
+WK09,Work,The Tyranny of Merit,STATES,CL12,Claim,"능력주의는 승자에게 오만을, 패자에게 굴욕을 준다",direct,원저작의 논지를 연구자가 요약
+WK09,Work,The Tyranny of Merit,STATES,CL13,Claim,학력주의는 능력주의가 낳은 차별이다,direct,원저작의 논지를 연구자가 요약
+WK08,Work,Justice and the Meritocratic State,STATES,CL14,Claim,학력주의의 보상은 지대이며 능력주의에 어긋난다,direct,원저작의 논지를 연구자가 요약
+WK10,Work,The Meritocracy Trap,STATES,CL15,Claim,능력주의는 새로운 세습 계급을 만든다,direct,원저작의 논지를 연구자가 요약
+WK01,Work,The Rise of the Meritocracy,STATES,CL16,Claim,능력으로 정당화된 새 지배계급은 더 경직될 수 있다,direct,원저작의 논지를 연구자가 요약
+WK08,Work,Justice and the Meritocratic State,STATES,CL17,Claim,세습 특권은 강한 기회 평등 정책으로 교정할 수 있다,direct,원저작의 논지를 연구자가 요약
+CL02,Claim,사람은 자기 능력에 걸맞은 것을 받을 자격이 있다,SUPPORTS,CL01,Claim,능력에 따른 분배는 정의롭다,direct,응분 전제
+CL03,Claim,기회의 평등이 있으면 경쟁 결과는 정당하다,SUPPORTS,CL01,Claim,능력에 따른 분배는 정의롭다,direct,조건부 정당화
+CL04,Claim,능력에 따른 채용은 지원자를 행위자로 존중한다,SUPPORTS,CL01,Claim,능력에 따른 분배는 정의롭다,interpreted,채용 논증을 분배 일반으로 확장
+CL05,Claim,기여에 비례한 보상은 정당하다,SUPPORTS,CL01,Claim,능력에 따른 분배는 정의롭다,interpreted,밀러는 응분을 여러 원리 중 하나로만 인정
+CL06,Claim,타고난 재능과 가정환경은 도덕적으로 임의적이다,ATTACKS,CL02,Claim,사람은 자기 능력에 걸맞은 것을 받을 자격이 있다,direct,응분의 토대를 겨냥
+CL06,Claim,타고난 재능과 가정환경은 도덕적으로 임의적이다,ATTACKS,CL03,Claim,기회의 평등이 있으면 경쟁 결과는 정당하다,direct,형식적·공정한 기회 평등만으로는 부족
+CL07,Claim,불평등은 최소 수혜자에게 이익일 때 허용된다,ATTACKS,CL01,Claim,능력에 따른 분배는 정의롭다,direct,능력주의 사회를 지지하지 않는다는 논의
+CL08,Claim,자격이 없어도 정당하게 가진 것에는 권리가 있다,ATTACKS,CL06,Claim,타고난 재능과 가정환경은 도덕적으로 임의적이다,direct,롤스의 임의성 논변에 대한 비판
+CL09,Claim,정형화된 분배 원칙은 자유로운 교환을 계속 간섭한다,ATTACKS,CL01,Claim,능력에 따른 분배는 정의롭다,interpreted,정형 원칙 비판을 능력주의에 적용
+CL09,Claim,정형화된 분배 원칙은 자유로운 교환을 계속 간섭한다,ATTACKS,CL07,Claim,불평등은 최소 수혜자에게 이익일 때 허용된다,direct,차등원칙도 정형 원칙이라는 비판
+CL10,Claim,시장 보상은 도덕적 공과를 반영하지 않으며 그렇게 만들려 해서도 안 된다,ATTACKS,CL01,Claim,능력에 따른 분배는 정의롭다,direct,공과에 따른 분배 비판
+CL10,Claim,시장 보상은 도덕적 공과를 반영하지 않으며 그렇게 만들려 해서도 안 된다,ATTACKS,CL05,Claim,기여에 비례한 보상은 정당하다,interpreted,시장가치와 공과의 구분을 기여 논변에 적용
+CL11,Claim,능력에 따른 위계는 시민의 동등한 관계를 해칠 수 있다,ATTACKS,CL01,Claim,능력에 따른 분배는 정의롭다,interpreted,앤더슨의 주 표적은 운 평등주의이며 능력주의 적용은 해석
+CL12,Claim,"능력주의는 승자에게 오만을, 패자에게 굴욕을 준다",ATTACKS,CL01,Claim,능력에 따른 분배는 정의롭다,direct,공동선 관점의 비판
+CL12,Claim,"능력주의는 승자에게 오만을, 패자에게 굴욕을 준다",ATTACKS,CL03,Claim,기회의 평등이 있으면 경쟁 결과는 정당하다,direct,기회가 평등해도 오만과 굴욕은 남음
+CL13,Claim,학력주의는 능력주의가 낳은 차별이다,ATTACKS,CL01,Claim,능력에 따른 분배는 정의롭다,direct,학력주의 비판
+CL14,Claim,학력주의의 보상은 지대이며 능력주의에 어긋난다,ATTACKS,CL13,Claim,학력주의는 능력주의가 낳은 차별이다,direct,학력주의는 능력주의의 실패라는 응답
+CL15,Claim,능력주의는 새로운 세습 계급을 만든다,ATTACKS,CL03,Claim,기회의 평등이 있으면 경쟁 결과는 정당하다,direct,기회 평등이 실제로는 무너진다는 비판
+CL16,Claim,능력으로 정당화된 새 지배계급은 더 경직될 수 있다,ATTACKS,CL01,Claim,능력에 따른 분배는 정의롭다,interpreted,풍자 소설의 서술을 논증으로 재구성
+CL17,Claim,세습 특권은 강한 기회 평등 정책으로 교정할 수 있다,ATTACKS,CL15,Claim,능력주의는 새로운 세습 계급을 만든다,interpreted,멀리건의 기회 평등 주장을 마코비츠 반론에 대응시킴
+CL01,Claim,능력에 따른 분배는 정의롭다,USES,CN01,Concept,능력(merit),interpreted,핵심 개념 태깅
+CL02,Claim,사람은 자기 능력에 걸맞은 것을 받을 자격이 있다,USES,CN01,Concept,능력(merit),interpreted,핵심 개념 태깅
+CL02,Claim,사람은 자기 능력에 걸맞은 것을 받을 자격이 있다,USES,CN02,Concept,응분(desert),interpreted,핵심 개념 태깅
+CL03,Claim,기회의 평등이 있으면 경쟁 결과는 정당하다,USES,CN04,Concept,기회의 평등,interpreted,핵심 개념 태깅
+CL04,Claim,능력에 따른 채용은 지원자를 행위자로 존중한다,USES,CN01,Concept,능력(merit),interpreted,핵심 개념 태깅
+CL04,Claim,능력에 따른 채용은 지원자를 행위자로 존중한다,USES,CN07,Concept,존중,interpreted,핵심 개념 태깅
+CL05,Claim,기여에 비례한 보상은 정당하다,USES,CN06,Concept,기여,interpreted,핵심 개념 태깅
+CL06,Claim,타고난 재능과 가정환경은 도덕적으로 임의적이다,USES,CN03,Concept,운,interpreted,핵심 개념 태깅
+CL06,Claim,타고난 재능과 가정환경은 도덕적으로 임의적이다,USES,CN02,Concept,응분(desert),interpreted,핵심 개념 태깅
+CL07,Claim,불평등은 최소 수혜자에게 이익일 때 허용된다,USES,CN04,Concept,기회의 평등,interpreted,핵심 개념 태깅
+CL08,Claim,자격이 없어도 정당하게 가진 것에는 권리가 있다,USES,CN05,Concept,권원(entitlement),interpreted,핵심 개념 태깅
+CL08,Claim,자격이 없어도 정당하게 가진 것에는 권리가 있다,USES,CN02,Concept,응분(desert),interpreted,핵심 개념 태깅
+CL09,Claim,정형화된 분배 원칙은 자유로운 교환을 계속 간섭한다,USES,CN05,Concept,권원(entitlement),interpreted,핵심 개념 태깅
+CL10,Claim,시장 보상은 도덕적 공과를 반영하지 않으며 그렇게 만들려 해서도 안 된다,USES,CN02,Concept,응분(desert),interpreted,핵심 개념 태깅
+CL10,Claim,시장 보상은 도덕적 공과를 반영하지 않으며 그렇게 만들려 해서도 안 된다,USES,CN06,Concept,기여,interpreted,핵심 개념 태깅
+CL11,Claim,능력에 따른 위계는 시민의 동등한 관계를 해칠 수 있다,USES,CN07,Concept,존중,interpreted,핵심 개념 태깅
+CL12,Claim,"능력주의는 승자에게 오만을, 패자에게 굴욕을 준다",USES,CN03,Concept,운,interpreted,핵심 개념 태깅
+CL12,Claim,"능력주의는 승자에게 오만을, 패자에게 굴욕을 준다",USES,CN07,Concept,존중,interpreted,핵심 개념 태깅
+CL13,Claim,학력주의는 능력주의가 낳은 차별이다,USES,CN07,Concept,존중,interpreted,핵심 개념 태깅
+CL15,Claim,능력주의는 새로운 세습 계급을 만든다,USES,CN08,Concept,세습,interpreted,핵심 개념 태깅
+CL15,Claim,능력주의는 새로운 세습 계급을 만든다,USES,CN04,Concept,기회의 평등,interpreted,핵심 개념 태깅
+CL16,Claim,능력으로 정당화된 새 지배계급은 더 경직될 수 있다,USES,CN08,Concept,세습,interpreted,핵심 개념 태깅
+CL17,Claim,세습 특권은 강한 기회 평등 정책으로 교정할 수 있다,USES,CN04,Concept,기회의 평등,interpreted,핵심 개념 태깅
+CL17,Claim,세습 특권은 강한 기회 평등 정책으로 교정할 수 있다,USES,CN08,Concept,세습,interpreted,핵심 개념 태깅
+CS01,Case,대입 정시 시험 선발,TESTS,CL03,Claim,기회의 평등이 있으면 경쟁 결과는 정당하다,interpreted,점수가 같아도 출발선이 같았는가
+CS01,Case,대입 정시 시험 선발,TESTS,CL06,Claim,타고난 재능과 가정환경은 도덕적으로 임의적이다,interpreted,준비 자원의 차이는 임의적인가
+CS02,Case,블라인드 채용,TESTS,CL04,Claim,능력에 따른 채용은 지원자를 행위자로 존중한다,interpreted,출신을 가리면 존중이 충분한가
+CS03,Case,지역균형 선발,TESTS,CL03,Claim,기회의 평등이 있으면 경쟁 결과는 정당하다,interpreted,실질적 기회 평등을 위한 조정인가
+CS03,Case,지역균형 선발,TESTS,CL02,Claim,사람은 자기 능력에 걸맞은 것을 받을 자격이 있다,interpreted,점수와 자격은 같은 것인가
+CS04,Case,학력별 임금 격차,TESTS,CL13,Claim,학력주의는 능력주의가 낳은 차별이다,interpreted,학위 보상이 차별인가
+CS04,Case,학력별 임금 격차,TESTS,CL14,Claim,학력주의의 보상은 지대이며 능력주의에 어긋난다,interpreted,학위 보상은 지대인가
